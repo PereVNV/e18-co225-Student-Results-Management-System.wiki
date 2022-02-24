@@ -4,7 +4,7 @@ _Welcome to the e18-co225-Student-Results-Management-System wiki!_
 
 Currently, there is no effective system to manage undergraduate students’ marks either it is handled manually or in spreadsheets. Therefore the aim of our project is to build a mobile application to automate the student grades management system process. Compared to the manual system this will save lots of time and also makes your work easier
 
-This app will help the undergrads to ** analyze their results and keep track **of them without the involvement of supervisors or lecturers.
+This app will help the undergrads to **analyze their results and keep track** of them without the involvement of supervisors or lecturers.
 
 ### This system involves two user criteria:
 
