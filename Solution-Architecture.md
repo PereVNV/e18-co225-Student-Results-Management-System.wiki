@@ -1,6 +1,6 @@
 # High-level system organization
 
-![image](https://user-images.githubusercontent.com/73380111/155575331-3107345c-c78b-463e-8d07-18d4972d2725.png)
+<kbd>![image](https://user-images.githubusercontent.com/73380111/155575331-3107345c-c78b-463e-8d07-18d4972d2725.png)</kbd>
 
 # The flow of data through the system
 <p align="center">  
