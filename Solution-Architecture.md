@@ -1,1 +1,1 @@
-#Solution Diagram#
+_Solution Diagram_
