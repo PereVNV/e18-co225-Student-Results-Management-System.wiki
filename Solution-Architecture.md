@@ -1,1 +1,2 @@
-_Solution Diagram_
+# High-level system organization
+
