@@ -20,4 +20,4 @@ _Welcome to the e18-co225-Student-Results-Management-System wiki!_
 </p>
 <p align="center">
 <kbd><img src="https://user-images.githubusercontent.com/73964224/155561682-7e1e36ad-3044-4465-8ccc-fc82f703de50.jpg"></kbd>
-</p
+</p>
