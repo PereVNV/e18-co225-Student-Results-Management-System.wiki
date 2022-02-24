@@ -23,3 +23,6 @@ implementation 'com.google.code.gson:gson:2.9.0'
 # Code Editors Used:
 * VS Code
 * Android Studio
+
+# Virtual Machine Instance
+ Google Cloud Instance  - to host server and have MySQL database
