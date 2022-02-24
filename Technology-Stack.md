@@ -15,7 +15,6 @@ implementation 'com.google.code.gson:gson:2.9.0'
 
 ### Dependencies Injection
 * Spring Data JPA – Java Persistence API and Hibernate.
-* Spring Web – To include Spring MVC and embed Tomcat into your project.
 * Spring Boot DevTools – Development Tools. 
 * MySQL Driver – JDBC Driver (any DB you want to use)
 
