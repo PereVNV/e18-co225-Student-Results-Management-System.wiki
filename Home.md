@@ -8,7 +8,7 @@ This app will help the undergrads to **analyze their results and keep track** of
 
 ### This system involves two user criteria:
 
-* Student Batch Administrator have two rules who is also the batch representative as well as a student
+* Student Batch Administrator have two roles who is also the batch representative as well as a student
 * Students
 
 ### Objectives of our application
