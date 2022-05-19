@@ -30,6 +30,6 @@ We have used firebase for authentication and to store and retrieve data.
 * Basic functions were written for separate modals
 * Integrating the project with firebase firestore
 * Authentication was done
-** We have used google signIn as the authentication method **
-** Only the mail address which ends with @eng.pdn.ac.lk can only signIn and the registration number can be identified using the mail
-** We ask additional details such as full name and department were also taken for further usage
+    * We have used google signIn as the authentication method 
+    * Only the mail address which ends with @eng.pdn.ac.lk can only signIn and the registration number can be identified using the mail
+    * We ask additional details such as full name and department were also taken for further usage
