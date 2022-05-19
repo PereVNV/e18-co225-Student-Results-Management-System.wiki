@@ -27,9 +27,18 @@ We have used firebase for authentication and to store and retrieve data.
 ### How the project was done...
 * Initially modals such as Student, Admin, Course, Department were identified
 * UI was designed roughly
-* Basic functions were written for separate modals
+* Basic functions were written for separate modals with comments
 * Integrating the project with firebase firestore
 * Authentication was done
     * We have used google signIn as the authentication method 
-    * Only the mail address which ends with @eng.pdn.ac.lk can only signIn and the registration number can be identified using the mail
-    * We ask additional details such as full name and department were also taken for further usage
+    * Only the mail address which ends with @eng.pdn.ac.lk can only signIn and access and the registration number can be identified using it
+    * We get additional details such as full name and department for further usage
+* Data structure was created in firebase
+* Everything was combined with debugging
+
+* Admin extends the Student class with additional methods of add, edit and remove courses
+
+### App Interface
+
+### User Guide 
+Given below is the user manual of the application in which the users can easily identify to operate the app.
