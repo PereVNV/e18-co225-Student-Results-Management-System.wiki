@@ -24,7 +24,7 @@ We have used firebase for authentication and to store and retrieve data.
 <kbd><img src="https://user-images.githubusercontent.com/73964224/155559955-fe803e98-714e-4734-921a-6cc406554196.jpg"></kbd>
 </p>
 
-###How the project was done...
+### How the project was done...
 * Initially modals such as Student, Admin, Course, Department were identified
 * UI was designed roughly
 * Basic functions were written for separate modals
