@@ -17,7 +17,9 @@ This app will help the undergrads to **analyze their results and keep track** of
 * The system will calculate their current GPA as well as the grades to be achieved to get the expected GPA of the user for upcoming semesters.
 * our system will also be able to pre calculate the required exam marks for the expected grade of a particular course based on the continuous assessment (quizzes, assignments, projects ) marks for that course
 
-We have used firebase for authentication and to store and retrieve data.
+* Admin extends the Student class with additional methods of add, edit and remove courses
+* We have used firebase for authentication and to store and retrieve data.
+
 <p align="center">
 
 **Given below is the flow diagram of the project**
@@ -26,7 +28,7 @@ We have used firebase for authentication and to store and retrieve data.
 
 ### How the project was done...
 * Initially modals such as Student, Admin, Course, Department were identified
-* UI was designed roughly
+* User Interface was designed roughly
 * Basic functions were written for separate modals with comments
 * Integrating the project with firebase firestore
 * Authentication was done
@@ -36,9 +38,9 @@ We have used firebase for authentication and to store and retrieve data.
 * Data structure was created in firebase
 * Everything was combined with debugging
 
-* Admin extends the Student class with additional methods of add, edit and remove courses
 
-### App Interface
+
+### Application Interface
 
 ### User Guide 
 Given below is the user manual of the application in which the users can easily identify to operate the app.
