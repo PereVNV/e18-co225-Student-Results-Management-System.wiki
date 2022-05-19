@@ -24,12 +24,12 @@ We have used firebase for authentication and to store and retrieve data.
 <kbd><img src="https://user-images.githubusercontent.com/73964224/155559955-fe803e98-714e-4734-921a-6cc406554196.jpg"></kbd>
 </p>
 
-###How the project was done...###
+###How the project was done...
 * Initially modals such as Student, Admin, Course, Department were identified
 * UI was designed roughly
 * Basic functions were written for separate modals
 * Integrating the project with firebase firestore
 * Authentication was done
-** We have used google signIn as the authentication method
+** We have used google signIn as the authentication method **
 ** Only the mail address which ends with @eng.pdn.ac.lk can only signIn and the registration number can be identified using the mail
 ** We ask additional details such as full name and department were also taken for further usage
