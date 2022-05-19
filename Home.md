@@ -18,6 +18,6 @@ This app will help the undergrads to **analyze their results and keep track** of
 * our system will also be able to pre calculate the required exam marks for the expected grade of a particular course based on the continuous assessment (quizzes, assignments, projects ) marks for that course
 <p align="center">
 
-Given below is the flow diagram of the project
+**Given below is the flow diagram of the project**
 <kbd><img src="https://user-images.githubusercontent.com/73964224/155559955-fe803e98-714e-4734-921a-6cc406554196.jpg"></kbd>
 </p>
