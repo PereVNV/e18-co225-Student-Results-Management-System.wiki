@@ -40,7 +40,3 @@ This app will help the undergrads to **analyze their results and keep track** of
 
 
 
-### Application Interface
-
-### User Guide 
-Given below is the user manual of the application in which the users can easily identify to operate the app.
