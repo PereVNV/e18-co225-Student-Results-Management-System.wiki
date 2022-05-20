@@ -16,7 +16,7 @@
 * FireStore - To Store and retrieve data from the Database in real-time.
 * FirebaseAuth - To Authenticate the User using google sign in
 
-`implementation 'com.google.firebase:firebase-firestore:24.0.1'`
+    `implementation 'com.google.firebase:firebase-firestore:24.0.1'`
 
     `implementation 'com.google.firebase:firebase-auth:21.0.4'`
 
